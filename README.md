@@ -1,16 +1,46 @@
-## Hi there 👋
+# Hi 👋, I'm Shiny Jaggani
 
-<!--
-**shinyjaggani/shinyjaggani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 M.Sc. Data Science Graduate
 
-Here are some ideas to get you started:
+💻 Passionate about Python, Data Science, Machine Learning, and Full Stack Development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me
+
+- 🌱 Currently improving my Python, SQL, Django, and Machine Learning skills.
+- 🚀 Looking for opportunities as a Data Analyst, Data Scientist, Python Developer, or Software Engineer.
+- 💡 I enjoy building real-world applications that solve practical problems.
+
+
+## 🛠️ Skills
+
+- Python
+- SQL
+- Django
+- Machine Learning
+- Data Analysis
+- Pandas
+- NumPy
+- Power BI
+- HTML
+- CSS
+- Git
+
+
+## 🚀 Projects
+
+### 🚗 AutoFusion
+AI-powered Roadside Assistance platform built using Django.
+
+### 😴 Driver Alertness Monitoring System
+Real-time driver drowsiness detection using Computer Vision.
+
+### 📊 Social Media Analytics
+Data analysis and visualization using Python.
+
+---
+
+## 📫 Connect with Me
+
+- LinkedIn: https://www.linkedin.com/in/shiny-jaggani
+
+Thanks for visiting my profile! 😊
